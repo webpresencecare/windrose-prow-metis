@@ -2,46 +2,87 @@
 
 > Part of **[the Windrose Suite](https://www.webpresencecare.com/windrose/)**: WordPress for networks of sites, private by default, multilingual if you want it, free for everyone. Each Windrose plugin and theme works on its own.
 
-A child theme of **Metis** (WordPress's flagship theme, https://github.com/WordPress/metis) for the Windrose Suite.
+A child theme of **Metis** (WordPress's flagship theme, https://github.com/WordPress/metis) for the Windrose Suite. It adds one thing to Metis: **the Dark Mode switch follows the site's own style**.
 
-> **Warning: Metis is still in development.** It has no release yet and changes almost every day. Its color names, its Dark Mode switch or its styles can change at any time, and this theme may then show the wrong colors until I adapt it. A check runs on every push and fails as soon as Metis renames something it relies on. Use it to try things out; for a live site, wait until Metis is released.
+> **Warning: Metis is still in development.** It has no release yet and changes almost every day. Its color names, its Dark Mode switch or its styles can change at any time, and this theme may then show the wrong colors until I adapt it. This version was made for Metis as of 2026-12-23 (commit `d4622b1`). A check runs on every push and every Monday, and fails as soon as Metis renames or changes something this theme relies on. Use it to try things out; for a live site, wait until Metis is released.
 
-- Requires WordPress 7.2, PHP 8.4 and the Metis theme. Works on single sites and networks, with or without the Windrose plugins.
-- Metis itself is never modified: `style.css`, `theme.json`, `functions.php`, `styles/*.json`.
+- Requires WordPress 7.2, PHP 7.4 (what Metis requires) and the Metis theme. Works on single sites and networks, with or without the Windrose plugins.
+- Metis itself is never modified. This theme is `style.css`, `theme.json`, `functions.php` and `styles/*.json`: no templates, no template parts, no patterns, no fonts, no CSS of its own. All of those are Metis's.
 
 ## What it does
 
-Every Windrose Prow theme gives its parent the same color names, the ones Ipsum and Twenty Twenty-Five share, so a style or a pattern made for one fits them all.
+**Light and dark, for every style.** Metis's Dark Mode switch (any Group with the class `metis-mode-toggle`) swaps the site's colors for those of Metis's Cimmeria style, whatever style the site uses. With this theme it shows the **other scheme of the site's own style**: a dark version of a light style, a light version of a dark one. Aeaea stays warm in the dark; Ismarus and Ogygia, which are dark, get a light scheme.
 
-**The adapter.** Metis names its colors `theme-1` to `theme-12`. This theme's palette holds the six common names, and `functions.php` adds CSS (site and editor) that makes Metis's names follow them:
+**Metis's own color names.** This theme does not rename or remove anything. Its palette and every style hold Metis's fourteen colors (`base`, `contrast`, `accent-1` to `accent-10`, `base-2`, `base-3`), so Metis's templates, parts, patterns, gradients and block styles find every color they name.
 
-| Metis | Follows |
+**Styles.** Metis's default style and its six variations (Aeaea, Aeolia, Cimmeria, Ismarus, Ithaca, Ogygia) exactly as Metis has them (colors, fonts, sizes), each with its other scheme added. Plus Open Sea (deep water blue on foam white, six soft accents), as in Windrose Prow for Ipsum, with Metis's fonts.
+
+Choosing a style copies its values into the site's saved styles: a later change to a style reaches a site when the style is chosen again.
+
+## How
+
+The other scheme lives in the style's own palette as **twin colors**, in Windrose Livery's format: for each color, a twin `windrose-livery-dark-<slug>` named "Dark: ..." (or `windrose-livery-light-<slug>`, "Light: ...", in a dark style). They travel with the style, and they can be edited in the Site Editor (Styles, Colors, Palette) like any color.
+
+`functions.php` does three things, all on the switch:
+
+1. It replaces `metis_mode_toggle_colors()` (Metis lets a child do so): the colors Metis writes over the palette while the switch is on are the twins of the style in effect, under Metis's own names. Metis's dark logos and icons are repainted in the other scheme's text color.
+2. In a dark style, it tells the browser that the switched page is light (`color-scheme`, for form controls and scrollbars); Metis always says dark.
+3. In a dark style, it names the button "Light mode" for assistive technology; Metis always names it "Dark mode".
+
+A style without twins (one made elsewhere) gets Metis's own Dark Mode, the colors of its Cimmeria style.
+
+## The colors by role
+
+Each scheme of each style gives the fourteen names these roles. Both schemes are checked for contrast (WCAG 2.2 AA, 4.5 to 1) on the pairs of text and background that Metis's templates and patterns use.
+
+| Metis's name | Role |
 |---|---|
-| `theme-1` | `base`: page background |
-| `theme-2` | `accent-3` Strong Contrast: body and strong text |
-| `theme-3` | `contrast`: softer text |
-| `theme-4` | `accent-5` Surface |
-| `theme-5` | `base` at 75 %, calculated |
-| `theme-6` | raised surface: `settings.custom.prow.raised` of the style, or `base` a little lighter |
-| `theme-7` to `theme-12` | soft accents: `settings.custom.prow.soft-1` to `soft-6` of the style, or the hue of `accent-1` turned in steps of 60 degrees and mixed into `base` |
+| `base` | page background |
+| `base-2` | raised surface (cards) |
+| `base-3` | page background at 75 % |
+| `contrast` | body text, strong text, buttons |
+| `accent-3` Strong Contrast | dark grounds with `base` text on them; the color of `contrast` |
+| `accent-4` | softer text, hovered links; `contrast` at 75 % in Metis's styles |
+| `accent-5` | faint surface; `contrast` at 5 % in Metis's styles |
+| `accent-6` Border | lines; the color of `accent-5` in Metis's styles |
+| `accent-1`, `accent-2`, `accent-7`, `accent-8`, `accent-9`, `accent-10` | six soft accents: grounds with `contrast` text on them, tops of Metis's gradients |
 
-`accent-1` (Accent) and `accent-6` (Border) are for patterns made in the common names; Metis's own templates do not use them. Metis's twelve gradients are built from its color names, so they follow too. The color pickers list the common names, not Metis's twelve.
+### From 0.1.0
 
-**Light and dark.** Metis's Dark Mode switch (any Group with the class `metis-mode-toggle`) swaps the site's colors for those of its Cimmeria style. Here it shows the **other scheme of the site's own style**: dark for a light style, light for a dark one. The other scheme is kept as twin colors in the palette, in Windrose Livery's format (`windrose-livery-dark-<slug>` or `windrose-livery-light-<slug>`), so a style made with Livery's Style Mermaid works with the switch as it is, and the twins can be edited in the Site Editor (Styles, Colors, Palette). The other scheme's raised surface and soft accents are `settings.custom.prow.dark-raised`, `dark-soft-1`... (or `light-`). A style without twins gets a neutral dark set. How: Metis lets a child replace `metis_mode_toggle_colors()`.
+Until December 2026 Metis named its colors `theme-1` to `theme-12`, and version 0.1.0 of this theme was an adapter: it replaced Metis's palette by six common names and made Metis's twelve follow them. Metis now has the common names itself, with other meanings for some of them. The styles were moved by role, not by name or number:
 
-**Styles.** Metis's default palette and its six variations (Aeaea, Aeolia, Cimmeria, Ismarus, Ithaca, Ogygia), each in the common names with its other scheme, replace Metis's own (a child's variation file replaces the parent's of the same name; a style in Metis's names would bypass the adapter). Plus Open Sea, as in Windrose Prow for Ipsum, with six soft accents.
+| 0.1.0 (Metis's name then) | Role | 0.2.0 |
+|---|---|---|
+| `base` (`theme-1`) | page background | `base` |
+| `accent-3` Strong Contrast (`theme-2`) | body and strong text | `contrast`, and `accent-3` for dark grounds |
+| `contrast` (`theme-3`) | softer text | `accent-4` |
+| `accent-5` Surface (`theme-4`) | faint surface | `accent-5` |
+| `accent-6` Border (Metis drew its lines with `theme-4`) | lines | `accent-6` |
+| calculated (`theme-5`) | page background at 75 % | `base-3` |
+| `settings.custom.prow.raised` (`theme-6`) | raised surface | `base-2` |
+| `settings.custom.prow.soft-1` to `soft-6` (`theme-7` to `theme-12`) | soft accents | `accent-1`, `accent-2`, `accent-7`, `accent-8`, `accent-9`, `accent-10` |
+| `accent-1` Accent (links and buttons in patterns made for the common names; Metis's templates never used it) | none in Metis | dropped: Metis's `accent-1` is the first soft accent |
+| twins for six names, `settings.custom.prow.dark-raised`, `dark-soft-1`... | the other scheme | twins for all fourteen names; `settings.custom.prow` is gone |
+| font size `2-x-large` | third largest size | `xx-large`, as Metis names it now |
+
+The other schemes keep their 0.1.0 colors. A style without twins got a neutral dark set in 0.1.0; now it gets Metis's own Dark Mode.
+
+**Updating a site from 0.1.0:** a style chosen with 0.1.0 is saved on the site with the six old names, so eight of Metis's colors are missing until you choose the style again (Appearance, Editor, Styles, Browse styles). Blocks you colored with `contrast` or `accent-1` yourself now show the new meaning of those names (strong text, first soft accent).
 
 ## Building the styles
 
-`theme.json` and `styles/*.json` are written by `node bin/build-styles.mjs` and committed. It needs two clones next to this one: `../metis` (the source of Metis's palettes) and `../windrose-livery` (its `makeTwins` calculates the other scheme and checks contrast). Sources of our own styles: `src/*.json` (six colors, `raised`, six `soft`). In a converted Metis style the Accent is Metis's first soft accent moved, same hue, until it reaches 4.5 to 1 on the background.
+`theme.json` and `styles/*.json` are written by `node bin/build-styles.mjs` and committed. It needs a clone of Metis next to this one (`../metis`), or `--remote` to read Metis from GitHub. It takes Metis's palette and each of Metis's style files as they are, adds the twins from `src/styles.json`, and checks both schemes for contrast. `src/styles.json` is the small source: for each style the other scheme's page background, raised surface, text color and six soft accents (the softer text, the faint surface, the line and the background at 75 % follow from them unless the source sets them), and for Open Sea its own fourteen colors too. `--check` writes nothing and fails when a committed file is not what the build would write.
 
-`node bin/check-metis.mjs` (`--remote` for GitHub) fails when Metis renames its colors or gradients or changes its switch. CI runs it on every push: when it fails, fetch Metis, adapt the map in `functions.php` and `bin/build-styles.mjs`, build again.
+`--check` also fails when Metis renames a color or adds or drops a style. The line color (`accent-6`) is measured against 3 to 1 (WCAG 1.4.11, as Metis draws its form fields with it) and reported, not enforced: in Metis's own palettes it is the text color at 5 %, about 1.1 to 1, and the other schemes follow Metis so that both schemes of a style look alike.
+
+`node bin/check-metis.mjs` (`--remote` for GitHub) fails when Metis changes how its switch gets and prints its colors or names its button, drops its Cimmeria style, or requires a newer WordPress or PHP than this theme. CI runs both with `--remote` on every push and every Monday: when one fails, fetch Metis, adapt `src/styles.json` or `functions.php`, build again.
 
 ## Development
 
-- Tests: Playwright (`tests/e2e/prow-metis.spec.mjs`) on a WordPress network with WP-CLI, Metis and this theme installed (environment variables `WINDROSE_E2E_HOST`, the network's host, default `localhost`; `WINDROSE_E2E_USER`, a network administrator, default `admin`), on a throwaway site `/prow-metis-e2e/`, deleted at the end.
-- PHPCS with the WordPress coding standards (`phpcs.xml.dist`) and PHPStan level 8 with the WordPress stubs (`phpstan.neon.dist`).
-- CI (`.github/workflows/ci.yml`): php -l on PHP 8.4 and 8.5, core's theme.json schema, theme header, Metis's names, zip build. Release (`release.yml`): tag `vX.Y.Z` builds `windrose-prow-metis.zip` (`bin/build-zip.sh`).
+- `wp eval-file wp-content/themes/windrose-prow-metis/tests/styles.php` (WP-CLI, with this repository as the theme's folder, since the zip has no tests, on a site whose active theme is this one; it saves nothing): for the default style, every style and a style without twins, every color, gradient, font size and font family that Metis's files name is defined, the fourteen colors are the style's own, the switch prints the other scheme, and a twin that is not a color never reaches the page. Add `print` to list the colors.
+- Playwright (`tests/e2e/prow-metis.spec.mjs`) on a WordPress network with WP-CLI, Metis and this theme installed (environment variables `WINDROSE_E2E_HOST`, the network's host, default `localhost`; `WINDROSE_E2E_USER`, a network administrator, default `admin`), on a throwaway site `/prow-metis-e2e/`, deleted at the end: each style applies with its colors and fonts, fonts come from Metis's folder only, the switch shows the style's other scheme and is kept, contrast in both schemes, right to left, the editor.
+- PHPCS with the WordPress coding standards (`phpcs.xml.dist`) and PHPStan level 8 (`phpstan.neon.dist`; it needs `szepeviktor/phpstan-wordpress` installed with PHPStan, which brings the WordPress stubs).
+- CI (`.github/workflows/ci.yml`): php -l on PHP 7.4, 8.4 and 8.5, core's theme.json schema, theme header, Metis's switch, the style files against the build (Metis's names and styles), zip build. Release (`release.yml`): tag `vX.Y.Z` builds `windrose-prow-metis.zip` (`bin/build-zip.sh`).
 
 ## Status
 

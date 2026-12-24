@@ -1,0 +1,87 @@
+{
+	"theme": {
+		"other": {
+			"base": "#161616",
+			"base-2": "#1f1f1f",
+			"contrast": "#eeeeee",
+			"soft": [ "#483400", "#562a1b", "#23411d", "#033d57", "#31335b", "#492b4d" ]
+		}
+	},
+	"aeaea": {
+		"other": {
+			"base": "#1a150f",
+			"base-2": "#231e18",
+			"contrast": "#ffebd3",
+			"soft": [ "#4d3103", "#393059", "#4d2947", "#2c3a44", "#004141", "#004049" ]
+		}
+	},
+	"aeolia": {
+		"other": {
+			"base": "#14151e",
+			"base-2": "#1d1e28",
+			"contrast": "#ffe8e9",
+			"soft": [ "#482b4e", "#183a5a", "#004331", "#3d3902", "#22401d", "#493300" ]
+		}
+	},
+	"cimmeria": {
+		"other": {
+			"base": "#fafafa",
+			"base-2": "#ffffff",
+			"contrast": "#161616",
+			"accent-4": "#161616b3",
+			"soft": [ "#e3e3e3", "#e3e3e3", "#e3e3e3", "#e3e3e3", "#e3e3e3", "#e3e3e3" ]
+		}
+	},
+	"ismarus": {
+		"other": {
+			"base": "#fff8fa",
+			"base-2": "#ffffff",
+			"contrast": "#171516",
+			"soft": [ "#ffd6e3", "#eedaff", "#eedaff", "#eedaff", "#dae2ff", "#eedaff" ]
+		}
+	},
+	"ithaca": {
+		"other": {
+			"base": "#161616",
+			"base-2": "#1f1f1f",
+			"contrast": "#e1f1ff",
+			"soft": [ "#00404b", "#164226", "#00423e", "#493400", "#56291f", "#2b355c" ]
+		}
+	},
+	"ogygia": {
+		"other": {
+			"base": "#f0fff0",
+			"base-2": "#ffffff",
+			"contrast": "#141716",
+			"soft": [ "#c7f0c7", "#d3e4ff", "#d3e4ff", "#d3e4ff", "#ffd6e7", "#d3e4ff" ]
+		}
+	},
+	"open-sea": {
+		"title": "Open Sea",
+		"palette": {
+			"base": [ "Foam", "#f6f9fb" ],
+			"contrast": [ "Night sea", "#0a2540" ],
+			"accent-3": [ "Strong Contrast", "#0a2540" ],
+			"accent-4": [ "Deep water", "#12263a" ],
+			"accent-5": [ "Mist", "#e3eef3" ],
+			"accent-6": [ "Line", "#12263a33" ],
+			"base-3": [ "Foam 75%", "#f6f9fbbf" ],
+			"base-2": [ "White", "#ffffff" ],
+			"accent-1": [ "Sea glass", "#cfeadf" ],
+			"accent-2": [ "Lagoon", "#c5e6e8" ],
+			"accent-7": [ "Sky", "#cfe3f5" ],
+			"accent-8": [ "Sand", "#f1e3c8" ],
+			"accent-9": [ "Shell", "#f6d3c8" ],
+			"accent-10": [ "Dusk", "#dcd8ec" ]
+		},
+		"other": {
+			"base": "#151617",
+			"base-2": "#1e1f20",
+			"contrast": "#e3f0ff",
+			"accent-4": "#e1efff",
+			"accent-5": "#1b2022",
+			"accent-6": "#e1efff33",
+			"soft": [ "#273d35", "#213d3f", "#2a3a48", "#413620", "#4b3028", "#393545" ]
+		}
+	}
+}

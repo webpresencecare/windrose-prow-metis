@@ -6,126 +6,144 @@
 		"color": {
 			"palette": [
 				{
-					"slug": "base",
+					"color": "#FAFAFA",
 					"name": "Snow",
-					"color": "#FAFAFA"
+					"slug": "base"
 				},
 				{
-					"slug": "contrast",
-					"name": "Deep Blue 75%",
-					"color": "#002D4DBF"
-				},
-				{
-					"slug": "accent-1",
-					"name": "Cyan",
-					"color": "#007f93"
-				},
-				{
-					"slug": "accent-3",
+					"color": "#002D4D",
 					"name": "Deep Blue",
-					"color": "#002D4D"
+					"slug": "contrast"
 				},
 				{
-					"slug": "accent-5",
+					"color": "#002D4D",
+					"name": "Strong Contrast",
+					"slug": "accent-3"
+				},
+				{
+					"color": "#002D4DBF",
+					"name": "Deep Blue 75%",
+					"slug": "accent-4"
+				},
+				{
+					"color": "#002D4D0D",
 					"name": "Deep Blue 5%",
-					"color": "#002D4D0D"
+					"slug": "accent-5"
 				},
 				{
-					"slug": "accent-6",
+					"color": "#002D4D0D",
 					"name": "Border",
-					"color": "#002D4D33"
+					"slug": "accent-6"
 				},
 				{
-					"slug": "windrose-livery-dark-base",
+					"color": "#FAFAFABF",
+					"name": "Snow 75%",
+					"slug": "base-3"
+				},
+				{
+					"color": "#FFFFFF",
+					"name": "White",
+					"slug": "base-2"
+				},
+				{
+					"color": "#0DD3F2",
+					"name": "Cyan",
+					"slug": "accent-1"
+				},
+				{
+					"color": "#75F09E",
+					"name": "Mint",
+					"slug": "accent-2"
+				},
+				{
+					"color": "#45CCC4",
+					"name": "Teal",
+					"slug": "accent-7"
+				},
+				{
+					"color": "#FFDD99",
+					"name": "Sand",
+					"slug": "accent-8"
+				},
+				{
+					"color": "#FEA18B",
+					"name": "Coral",
+					"slug": "accent-9"
+				},
+				{
+					"color": "#86A0FF",
+					"name": "Cornflower",
+					"slug": "accent-10"
+				},
+				{
+					"color": "#161616",
 					"name": "Dark: Snow",
-					"color": "#161616"
+					"slug": "windrose-livery-dark-base"
 				},
 				{
-					"slug": "windrose-livery-dark-contrast",
-					"name": "Dark: Deep Blue 75%",
-					"color": "#e1f1ffbf"
-				},
-				{
-					"slug": "windrose-livery-dark-accent-1",
-					"name": "Dark: Cyan",
-					"color": "#40a4b9"
-				},
-				{
-					"slug": "windrose-livery-dark-accent-3",
+					"color": "#e1f1ff",
 					"name": "Dark: Deep Blue",
-					"color": "#e1f1ff"
+					"slug": "windrose-livery-dark-contrast"
 				},
 				{
-					"slug": "windrose-livery-dark-accent-5",
+					"color": "#e1f1ff",
+					"name": "Dark: Strong Contrast",
+					"slug": "windrose-livery-dark-accent-3"
+				},
+				{
+					"color": "#e1f1ffbf",
+					"name": "Dark: Deep Blue 75%",
+					"slug": "windrose-livery-dark-accent-4"
+				},
+				{
+					"color": "#e1f1ff0d",
 					"name": "Dark: Deep Blue 5%",
-					"color": "#e1f1ff0d"
+					"slug": "windrose-livery-dark-accent-5"
 				},
 				{
-					"slug": "windrose-livery-dark-accent-6",
+					"color": "#e1f1ff0d",
 					"name": "Dark: Border",
-					"color": "#e1f1ff33"
-				}
-			],
-			"gradients": [
-				{
-					"gradient": "linear-gradient(180deg, var(--wp--preset--color--theme-7) 0%, rgb(from var(--wp--preset--color--theme-1) r g b / 0%) 100%)",
-					"name": "Cyan fade",
-					"slug": "gradient-1"
+					"slug": "windrose-livery-dark-accent-6"
 				},
 				{
-					"gradient": "linear-gradient(180deg, var(--wp--preset--color--theme-8) 0%, rgb(from var(--wp--preset--color--theme-1) r g b / 0%) 100%)",
-					"name": "Mint fade",
-					"slug": "gradient-2"
+					"color": "#161616bf",
+					"name": "Dark: Snow 75%",
+					"slug": "windrose-livery-dark-base-3"
 				},
 				{
-					"gradient": "linear-gradient(180deg, var(--wp--preset--color--theme-9) 0%, rgb(from var(--wp--preset--color--theme-1) r g b / 0%) 100%)",
-					"name": "Teal fade",
-					"slug": "gradient-3"
+					"color": "#1f1f1f",
+					"name": "Dark: White",
+					"slug": "windrose-livery-dark-base-2"
 				},
 				{
-					"gradient": "linear-gradient(180deg, var(--wp--preset--color--theme-10) 0%, rgb(from var(--wp--preset--color--theme-1) r g b / 0%) 100%)",
-					"name": "Sand fade",
-					"slug": "gradient-4"
+					"color": "#00404b",
+					"name": "Dark: Cyan",
+					"slug": "windrose-livery-dark-accent-1"
 				},
 				{
-					"gradient": "linear-gradient(180deg, var(--wp--preset--color--theme-11) 0%, rgb(from var(--wp--preset--color--theme-1) r g b / 0%) 100%)",
-					"name": "Coral fade",
-					"slug": "gradient-5"
+					"color": "#164226",
+					"name": "Dark: Mint",
+					"slug": "windrose-livery-dark-accent-2"
 				},
 				{
-					"gradient": "linear-gradient(180deg, var(--wp--preset--color--theme-12) 0%, rgb(from var(--wp--preset--color--theme-1) r g b / 0%) 100%)",
-					"name": "Cornflower fade",
-					"slug": "gradient-6"
+					"color": "#00423e",
+					"name": "Dark: Teal",
+					"slug": "windrose-livery-dark-accent-7"
 				},
 				{
-					"gradient": "linear-gradient(180deg, var(--wp--preset--color--theme-4) 0%, rgb(from var(--wp--preset--color--theme-4) r g b / 0%) 100%)",
-					"name": "Veil fade",
-					"slug": "gradient-7"
+					"color": "#493400",
+					"name": "Dark: Sand",
+					"slug": "windrose-livery-dark-accent-8"
 				},
 				{
-					"gradient": "linear-gradient(180deg, rgb(from var(--wp--preset--color--theme-4) r g b / 0%) 0%, var(--wp--preset--color--theme-4) 100%)",
-					"name": "Veil rise",
-					"slug": "gradient-8"
+					"color": "#56291f",
+					"name": "Dark: Coral",
+					"slug": "windrose-livery-dark-accent-9"
 				},
 				{
-					"gradient": "linear-gradient(180deg, rgb(from var(--wp--preset--color--theme-1) r g b / 60%) 0%, rgb(from var(--wp--preset--color--theme-1) r g b / 0%) 100%)",
-					"name": "Glow fade",
-					"slug": "gradient-9"
-				},
-				{
-					"gradient": "linear-gradient(180deg, rgb(from var(--wp--preset--color--theme-1) r g b / 0%) 0%, rgb(from var(--wp--preset--color--theme-1) r g b / 60%) 100%)",
-					"name": "Shade rise",
-					"slug": "gradient-10"
-				},
-				{
-					"gradient": "linear-gradient(180deg, var(--wp--preset--color--theme-6) 40%, rgb(from var(--wp--preset--color--theme-6) r g b / 0%) 100%)",
-					"name": "White fade",
-					"slug": "gradient-11"
-				},
-				{
-					"gradient": "linear-gradient(180deg, rgb(from var(--wp--preset--color--theme-6) r g b / 0%) 0%, var(--wp--preset--color--theme-6) 60%)",
-					"name": "White rise",
-					"slug": "gradient-12"
+					"color": "#2b355c",
+					"name": "Dark: Cornflower",
+					"slug": "windrose-livery-dark-accent-10"
 				}
 			]
 		},
@@ -171,7 +189,7 @@
 					},
 					"name": "2X-Large",
 					"size": "2.5rem",
-					"slug": "2-x-large"
+					"slug": "xx-large"
 				},
 				{
 					"fluid": {
@@ -192,24 +210,6 @@
 					"slug": "4-x-large"
 				}
 			]
-		},
-		"custom": {
-			"prow": {
-				"raised": "#FFFFFF",
-				"dark-raised": "#1f1f1f",
-				"soft-1": "#0DD3F2",
-				"dark-soft-1": "#00404b",
-				"soft-2": "#75F09E",
-				"dark-soft-2": "#164226",
-				"soft-3": "#45CCC4",
-				"dark-soft-3": "#00423e",
-				"soft-4": "#FFDD99",
-				"dark-soft-4": "#493400",
-				"soft-5": "#FEA18B",
-				"dark-soft-5": "#56291f",
-				"soft-6": "#86A0FF",
-				"dark-soft-6": "#2b355c"
-			}
 		}
 	},
 	"styles": {

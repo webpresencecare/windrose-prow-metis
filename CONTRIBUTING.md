@@ -15,7 +15,7 @@ Thank you for looking. Windrose Prow for Metis is part of [the Windrose Suite](h
 
 Please open an issue first, so we can agree on the approach. Then:
 
-- Target WordPress 7.2+ and PHP 8.4+.
+- Target WordPress 7.2+ and PHP 7.4+ (what Metis requires).
 - Never modify WordPress core or third-party plugins: hooks, filters and public APIs only.
 - Follow the naming conventions (prefix `windrose`, `Windrose\<Name>` namespace, `windrose-<name>` text domain).
 - All user-facing strings translatable, US English, `sprintf` with numbered placeholders and `/* translators: */` comments.

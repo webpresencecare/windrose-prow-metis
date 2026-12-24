@@ -1,12 +1,12 @@
-# PHPStan level 8, on PHP 8.4, with the WordPress stubs (php-stubs/wordpress-stubs): phpstan analyse -c phpstan.neon.dist
+# PHPStan level 8, for PHP 7.4 to 8.5: phpstan analyse -c phpstan.neon.dist
+# Needs szepeviktor/phpstan-wordpress next to PHPStan (Composer's phpstan/extension-installer loads it): it brings the
+# WordPress stubs (php-stubs/wordpress-stubs), so this file names no path to them.
 parameters:
     level: 8
     phpVersion:
-        min: 80400
+        min: 70400
         max: 80599
     treatPhpDocTypesAsCertain: false
     reportUnmatchedIgnoredErrors: true
     paths:
         - functions.php
-    scanFiles:
-        - /var/www/html/tools/vendor/php-stubs/wordpress-stubs/wordpress-stubs.php

@@ -1,7 +1,9 @@
-# Checks every push to main and every pull request: php -l on PHP 8.4 and 8.5, core's theme.json schema accepts
-# theme.json and every style variation, the theme header has what WordPress needs, Metis on GitHub still has the names
-# and the switch this theme stands on, and the release zip builds. PHPCS, PHPStan and Playwright run locally only
-# (Playwright needs a WordPress network). A green tick before tagging a release.
+# Checks every push to main, every pull request, and every Monday morning (Metis changes without a push here): php -l
+# on PHP 7.4, 8.4 and 8.5, core's theme.json schema accepts theme.json and every style variation, the theme header has
+# what WordPress needs, Metis on GitHub still has the switch this theme stands on, theme.json and the styles are what
+# the build writes from Metis's current files (its color names, its styles, contrast), and the release zip builds. PHPCS,
+# PHPStan, the WP-CLI check and Playwright run locally only (the last two need WordPress). A green tick before tagging
+# a release.
 name: CI
 
 on:
@@ -9,6 +11,10 @@ on:
     branches:
       - main
   pull_request:
+  schedule:
+    # Mondays at 05:23 UTC.
+    - cron: '23 5 * * 1'
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -24,7 +30,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        php: [ '8.4', '8.5' ]
+        php: [ '7.4', '8.4', '8.5' ]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
@@ -40,7 +46,7 @@ jobs:
           exit $status
 
   theme:
-    name: Theme files, Metis's names and zip
+    name: Theme files, Metis's switch, names and styles, zip
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -57,7 +63,13 @@ jobs:
             grep -q "^$field: ." style.css || { echo "::error::style.css has no $field header."; exit 1; }
           done
           grep -q '^Template: metis$' style.css
-      - name: Metis still has the names and the switch this theme stands on
+      - name: Metis still has the switch this theme stands on
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: node bin/check-metis.mjs --remote
+      - name: Metis's names and styles (theme.json and the styles are what the build writes from them)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node bin/build-styles.mjs --check --remote
       - name: Build the zip
         run: bash bin/build-zip.sh

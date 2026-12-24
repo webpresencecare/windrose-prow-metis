@@ -6,84 +6,146 @@
 		"color": {
 			"palette": [
 				{
-					"slug": "base",
+					"color": "#f6f9fb",
 					"name": "Foam",
-					"color": "#f6f9fb"
+					"slug": "base"
 				},
 				{
-					"slug": "contrast",
-					"name": "Deep water",
-					"color": "#12263a"
-				},
-				{
-					"slug": "accent-1",
-					"name": "Teal",
-					"color": "#0b6e78"
-				},
-				{
-					"slug": "accent-3",
+					"color": "#0a2540",
 					"name": "Night sea",
-					"color": "#0a2540"
+					"slug": "contrast"
 				},
 				{
-					"slug": "accent-5",
+					"color": "#0a2540",
+					"name": "Strong Contrast",
+					"slug": "accent-3"
+				},
+				{
+					"color": "#12263a",
+					"name": "Deep water",
+					"slug": "accent-4"
+				},
+				{
+					"color": "#e3eef3",
 					"name": "Mist",
-					"color": "#e3eef3"
+					"slug": "accent-5"
 				},
 				{
-					"slug": "accent-6",
+					"color": "#12263a33",
 					"name": "Line",
-					"color": "#12263a33"
+					"slug": "accent-6"
 				},
 				{
-					"slug": "windrose-livery-dark-base",
+					"color": "#f6f9fbbf",
+					"name": "Foam 75%",
+					"slug": "base-3"
+				},
+				{
+					"color": "#ffffff",
+					"name": "White",
+					"slug": "base-2"
+				},
+				{
+					"color": "#cfeadf",
+					"name": "Sea glass",
+					"slug": "accent-1"
+				},
+				{
+					"color": "#c5e6e8",
+					"name": "Lagoon",
+					"slug": "accent-2"
+				},
+				{
+					"color": "#cfe3f5",
+					"name": "Sky",
+					"slug": "accent-7"
+				},
+				{
+					"color": "#f1e3c8",
+					"name": "Sand",
+					"slug": "accent-8"
+				},
+				{
+					"color": "#f6d3c8",
+					"name": "Shell",
+					"slug": "accent-9"
+				},
+				{
+					"color": "#dcd8ec",
+					"name": "Dusk",
+					"slug": "accent-10"
+				},
+				{
+					"color": "#151617",
 					"name": "Dark: Foam",
-					"color": "#151617"
+					"slug": "windrose-livery-dark-base"
 				},
 				{
-					"slug": "windrose-livery-dark-contrast",
-					"name": "Dark: Deep water",
-					"color": "#e1efff"
-				},
-				{
-					"slug": "windrose-livery-dark-accent-1",
-					"name": "Dark: Teal",
-					"color": "#5db0ba"
-				},
-				{
-					"slug": "windrose-livery-dark-accent-3",
+					"color": "#e3f0ff",
 					"name": "Dark: Night sea",
-					"color": "#e3f0ff"
+					"slug": "windrose-livery-dark-contrast"
 				},
 				{
-					"slug": "windrose-livery-dark-accent-5",
+					"color": "#e3f0ff",
+					"name": "Dark: Strong Contrast",
+					"slug": "windrose-livery-dark-accent-3"
+				},
+				{
+					"color": "#e1efff",
+					"name": "Dark: Deep water",
+					"slug": "windrose-livery-dark-accent-4"
+				},
+				{
+					"color": "#1b2022",
 					"name": "Dark: Mist",
-					"color": "#1b2022"
+					"slug": "windrose-livery-dark-accent-5"
 				},
 				{
-					"slug": "windrose-livery-dark-accent-6",
+					"color": "#e1efff33",
 					"name": "Dark: Line",
-					"color": "#e1efff33"
+					"slug": "windrose-livery-dark-accent-6"
+				},
+				{
+					"color": "#151617bf",
+					"name": "Dark: Foam 75%",
+					"slug": "windrose-livery-dark-base-3"
+				},
+				{
+					"color": "#1e1f20",
+					"name": "Dark: White",
+					"slug": "windrose-livery-dark-base-2"
+				},
+				{
+					"color": "#273d35",
+					"name": "Dark: Sea glass",
+					"slug": "windrose-livery-dark-accent-1"
+				},
+				{
+					"color": "#213d3f",
+					"name": "Dark: Lagoon",
+					"slug": "windrose-livery-dark-accent-2"
+				},
+				{
+					"color": "#2a3a48",
+					"name": "Dark: Sky",
+					"slug": "windrose-livery-dark-accent-7"
+				},
+				{
+					"color": "#413620",
+					"name": "Dark: Sand",
+					"slug": "windrose-livery-dark-accent-8"
+				},
+				{
+					"color": "#4b3028",
+					"name": "Dark: Shell",
+					"slug": "windrose-livery-dark-accent-9"
+				},
+				{
+					"color": "#393545",
+					"name": "Dark: Dusk",
+					"slug": "windrose-livery-dark-accent-10"
 				}
 			]
-		},
-		"custom": {
-			"prow": {
-				"raised": "#ffffff",
-				"dark-raised": "#1e1f20",
-				"soft-1": "#cfeadf",
-				"dark-soft-1": "#273d35",
-				"soft-2": "#c5e6e8",
-				"dark-soft-2": "#213d3f",
-				"soft-3": "#cfe3f5",
-				"dark-soft-3": "#2a3a48",
-				"soft-4": "#f1e3c8",
-				"dark-soft-4": "#413620",
-				"soft-5": "#f6d3c8",
-				"dark-soft-5": "#4b3028",
-				"soft-6": "#dcd8ec",
-				"dark-soft-6": "#393545"
-			}
 		}
 	}
 }

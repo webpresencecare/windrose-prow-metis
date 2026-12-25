@@ -1,6 +1,7 @@
 /**
  * Windrose Prow for Metis on a WordPress network with WP-CLI. Environment: WINDROSE_E2E_HOST (the network's host,
- * default localhost), WINDROSE_E2E_USER (a network administrator for WP-CLI, default admin).
+ * default localhost), WINDROSE_E2E_USER (a network administrator for WP-CLI, default admin), WINDROSE_E2E_WP_PATH
+ * (the WordPress folder).
  * Works on a throwaway site created here and deleted at the end, never on the network's other sites.
  */
 import { execFileSync } from 'node:child_process';
@@ -11,13 +12,19 @@ import { test, expect } from '@playwright/test';
 
 const HOST = process.env.WINDROSE_E2E_HOST ?? 'localhost';
 const USER = process.env.WINDROSE_E2E_USER ?? 'admin';
+// The WordPress folder for WP-CLI: WINDROSE_E2E_WP_PATH. Without it WP-CLI finds WordPress itself, from the folder the
+// tests run in (or its own configuration).
+const WP_ARGS = process.env.WINDROSE_E2E_WP_PATH ? [ `--path=${ process.env.WINDROSE_E2E_WP_PATH }` ] : [];
 const SLUG = 'prow-metis-e2e';
 const SITE = `https://${ HOST }/${ SLUG }/`;
 const THEME = fileURLToPath( new URL( '../..', import.meta.url ) ).replace( /\/$/, '' );
 const wp = ( ...args ) =>
-	execFileSync( 'wp', [ ...args, '--path=/var/www/html/web', `--url=${ SITE }` ], { encoding: 'utf8' } ).trim();
+	execFileSync( 'wp', [ ...args, ...WP_ARGS, `--url=${ SITE }` ], { encoding: 'utf8' } ).trim();
 const wpNetwork = ( ...args ) =>
-	execFileSync( 'wp', [ ...args, '--path=/var/www/html/web', `--url=https://${ HOST }/` ], { encoding: 'utf8' } ).trim();
+	execFileSync( 'wp', [ ...args, ...WP_ARGS, `--url=https://${ HOST }/` ], { encoding: 'utf8' } ).trim();
+let wpFolder = '';
+/** The WordPress folder, no slash at its end: WINDROSE_E2E_WP_PATH, or the one WP-CLI answers. */
+const wpPath = () => ( wpFolder ||= ( process.env.WINDROSE_E2E_WP_PATH || wpNetwork( 'eval', 'echo ABSPATH;' ) ).replace( /\/+$/, '' ) );
 const apply = ( title ) => wp( 'eval-file', `${ THEME }/tests/e2e/apply-style.php`, title, `--user=${ USER }` );
 const read = ( path ) => JSON.parse( readFileSync( path, 'utf8' ) );
 
@@ -154,7 +161,7 @@ test.afterAll( () => {
 	wpNetwork( 'site', 'delete', `--slug=${ SLUG }`, '--yes' );
 	// Core leaves the deleted site's empty uploads folder behind.
 	if ( /^\d+$/.test( siteId ) ) {
-		rmSync( `/var/www/html/web/wp-content/uploads/sites/${ siteId }`, { recursive: true, force: true } );
+		rmSync( `${ wpPath() }/wp-content/uploads/sites/${ siteId }`, { recursive: true, force: true } );
 	}
 } );
 

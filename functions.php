@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-const WINDROSE_PROW_METIS_VERSION = '0.2.1';
+const WINDROSE_PROW_METIS_VERSION = '0.2.2';
 
 /**
  * The other scheme of the site's style: "dark" or "light" and, for each color of the palette that has a twin, the

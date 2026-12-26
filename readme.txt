@@ -3,7 +3,7 @@ Contributors: patricia70
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.2.1
+Stable tag: 0.2.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -38,6 +38,10 @@ Security: please report vulnerabilities privately through GitHub: https://github
 Yes. I write the Windrose plugins and themes with Claude Code, Anthropic's AI coding assistant: I design each feature, test it on real sites and review every release, and every commit written with Claude says so. Independent reviews are welcome on GitHub.
 
 == Changelog ==
+
+= 0.2.2 =
+* The release zip now holds a translations template (languages/windrose-prow-metis.pot): the theme's name and description, and the names of its styles and colors. WordPress loads translations placed in that folder itself.
+* No change in behavior.
 
 = 0.2.1 =
 * No change in behavior: the styles and the Dark Mode switch are as they were, and sites need not choose their style again.

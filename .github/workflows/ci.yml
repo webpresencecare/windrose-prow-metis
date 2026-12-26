@@ -55,7 +55,7 @@ jobs:
           node-version: '24'
       - name: theme.json and style variations against core's theme.json schema
         run: |
-          curl -sSfL -o /tmp/schema.json https://schemas.wp.org/trunk/theme.json
+          curl -sSfL --retry 4 --retry-delay 15 -o /tmp/schema.json https://schemas.wp.org/trunk/theme.json
           npx --yes -p ajv-cli@5.0.0 -p ajv-formats@3.0.1 ajv validate --spec=draft7 --strict=false -c ajv-formats -s /tmp/schema.json -d 'theme.json' -d 'styles/*.json'
       - name: Theme header
         run: |

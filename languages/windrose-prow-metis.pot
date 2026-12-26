@@ -1,0 +1,1049 @@
+# Copyright (C) 2026 Patricia BT
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-26T09:34:14+01:00\n"
+"Project-Id-Version: Windrose Prow for Metis 0.2.2\n"
+"Report-Msgid-Bugs-To: https://github.com/webpresencecare/windrose-prow-metis/issues\n"
+"X-Domain: windrose-prow-metis\n"
+"X-Generator: WP-CLI 3.1.0-alpha-909b036\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Windrose Prow for Metis"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://www.webpresencecare.com/themes"
+msgstr ""
+
+#. Description of the theme
+#: style.css:6
+msgid "A child of Metis for the Windrose Suite. Metis's Dark Mode switch shows the other scheme of the site's own style (dark for a light style, light for a dark one), for Metis's default style, its six variations and Open Sea."
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+msgid "Patricia BT"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://patriciabt.com"
+msgstr ""
+
+#: functions.php:136
+msgid "Light mode"
+msgstr ""
+
+#: theme.json
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Snow"
+msgstr ""
+
+#: theme.json
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Black"
+msgstr ""
+
+#: theme.json
+#: styles/aeaea.json
+#: styles/aeolia.json
+#: styles/cimmeria.json
+#: styles/ismarus.json
+#: styles/ithaca.json
+#: styles/ogygia.json
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Strong Contrast"
+msgstr ""
+
+#: theme.json
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Black 75%"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Black 5%"
+msgstr ""
+
+#: theme.json
+#: styles/aeaea.json
+#: styles/aeolia.json
+#: styles/cimmeria.json
+#: styles/ismarus.json
+#: styles/ithaca.json
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Border"
+msgstr ""
+
+#: theme.json
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Snow 75%"
+msgstr ""
+
+#: theme.json
+#: styles/cimmeria.json
+#: styles/ithaca.json
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "White"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Gold"
+msgstr ""
+
+#: theme.json
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Coral"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Green"
+msgstr ""
+
+#: theme.json
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Blue"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Periwinkle"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Pink"
+msgstr ""
+
+#: theme.json
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Snow"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark: Black"
+msgstr ""
+
+#: theme.json
+#: styles/aeaea.json
+#: styles/aeolia.json
+#: styles/ithaca.json
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Strong Contrast"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark: Black 75%"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark: Black 5%"
+msgstr ""
+
+#: theme.json
+#: styles/aeaea.json
+#: styles/aeolia.json
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Border"
+msgstr ""
+
+#: theme.json
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Snow 75%"
+msgstr ""
+
+#: theme.json
+#: styles/ithaca.json
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: White"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark: Gold"
+msgstr ""
+
+#: theme.json
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Coral"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark: Green"
+msgstr ""
+
+#: theme.json
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Blue"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark: Periwinkle"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark: Pink"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Style variation name"
+msgid "Aeaea"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Cream"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Espresso"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Espresso 75%"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Espresso 5%"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Cream 75%"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Cream Light"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Honey"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Lavender"
+msgstr ""
+
+#: styles/aeaea.json
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Orchid"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Slate"
+msgstr ""
+
+#: styles/aeaea.json
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Teal"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Aqua"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Cream"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Espresso"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Espresso 75%"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Espresso 5%"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Cream 75%"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Cream Light"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Honey"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Lavender"
+msgstr ""
+
+#: styles/aeaea.json
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Orchid"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Slate"
+msgstr ""
+
+#: styles/aeaea.json
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Teal"
+msgstr ""
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Aqua"
+msgstr ""
+
+#: styles/aeaea.json
+#: styles/aeolia.json
+#: styles/ismarus.json
+#: styles/ithaca.json
+#: styles/ogygia.json
+msgctxt "Font size name"
+msgid "X-Small"
+msgstr ""
+
+#: styles/aeaea.json
+#: styles/aeolia.json
+#: styles/ismarus.json
+#: styles/ithaca.json
+#: styles/ogygia.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: styles/aeaea.json
+#: styles/aeolia.json
+#: styles/ismarus.json
+#: styles/ithaca.json
+#: styles/ogygia.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: styles/aeaea.json
+#: styles/aeolia.json
+#: styles/ismarus.json
+#: styles/ithaca.json
+#: styles/ogygia.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: styles/aeaea.json
+#: styles/aeolia.json
+#: styles/ismarus.json
+#: styles/ithaca.json
+#: styles/ogygia.json
+msgctxt "Font size name"
+msgid "X-Large"
+msgstr ""
+
+#: styles/aeaea.json
+#: styles/aeolia.json
+#: styles/ismarus.json
+#: styles/ithaca.json
+#: styles/ogygia.json
+msgctxt "Font size name"
+msgid "2X-Large"
+msgstr ""
+
+#: styles/aeaea.json
+#: styles/aeolia.json
+#: styles/ismarus.json
+#: styles/ithaca.json
+#: styles/ogygia.json
+msgctxt "Font size name"
+msgid "3X-Large"
+msgstr ""
+
+#: styles/aeaea.json
+#: styles/aeolia.json
+#: styles/ismarus.json
+#: styles/ithaca.json
+#: styles/ogygia.json
+msgctxt "Font size name"
+msgid "4X-Large"
+msgstr ""
+
+#: styles/aeolia.json
+msgctxt "Style variation name"
+msgid "Aeolia"
+msgstr ""
+
+#: styles/aeolia.json
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Mist"
+msgstr ""
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Wine"
+msgstr ""
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Wine 75%"
+msgstr ""
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Wine 5%"
+msgstr ""
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Mist 75%"
+msgstr ""
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Mist Light"
+msgstr ""
+
+#: styles/aeolia.json
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Mint"
+msgstr ""
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Citron"
+msgstr ""
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Lime"
+msgstr ""
+
+#: styles/aeolia.json
+#: styles/ithaca.json
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Sand"
+msgstr ""
+
+#: styles/aeolia.json
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Mist"
+msgstr ""
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Wine"
+msgstr ""
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Wine 75%"
+msgstr ""
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Wine 5%"
+msgstr ""
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Mist 75%"
+msgstr ""
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Mist Light"
+msgstr ""
+
+#: styles/aeolia.json
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Mint"
+msgstr ""
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Citron"
+msgstr ""
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Lime"
+msgstr ""
+
+#: styles/aeolia.json
+#: styles/ithaca.json
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Sand"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Style variation name"
+msgid "Cimmeria"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "White 70%"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "White 5%"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Carbon"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Graphite"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Iron"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Soot"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Lead"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Steel"
+msgstr ""
+
+#: styles/cimmeria.json
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Ink"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: Black"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: White"
+msgstr ""
+
+#: styles/cimmeria.json
+#: styles/ismarus.json
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Strong Contrast"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: White 70%"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: White 5%"
+msgstr ""
+
+#: styles/cimmeria.json
+#: styles/ismarus.json
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Border"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: Black 75%"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: Carbon"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: Graphite"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: Iron"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: Soot"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: Lead"
+msgstr ""
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: Steel"
+msgstr ""
+
+#: styles/cimmeria.json
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Ink"
+msgstr ""
+
+#: styles/cimmeria.json
+#: styles/ismarus.json
+#: styles/ogygia.json
+msgctxt "Duotone name"
+msgid "Black and white"
+msgstr ""
+
+#: styles/cimmeria.json
+#: styles/ismarus.json
+#: styles/ogygia.json
+msgctxt "Duotone name"
+msgid "Artwork"
+msgstr ""
+
+#: styles/ismarus.json
+msgctxt "Style variation name"
+msgid "Ismarus"
+msgstr ""
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Mulberry"
+msgstr ""
+
+#: styles/ismarus.json
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Off White"
+msgstr ""
+
+#: styles/ismarus.json
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Off White 75%"
+msgstr ""
+
+#: styles/ismarus.json
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Off White 5%"
+msgstr ""
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Mulberry 75%"
+msgstr ""
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Mulberry Light"
+msgstr ""
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Rose"
+msgstr ""
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Plum"
+msgstr ""
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Plum 2"
+msgstr ""
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Plum 3"
+msgstr ""
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Plum 4"
+msgstr ""
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Mulberry"
+msgstr ""
+
+#: styles/ismarus.json
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Off White"
+msgstr ""
+
+#: styles/ismarus.json
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Off White 75%"
+msgstr ""
+
+#: styles/ismarus.json
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Off White 5%"
+msgstr ""
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Mulberry 75%"
+msgstr ""
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Mulberry Light"
+msgstr ""
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Rose"
+msgstr ""
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Plum"
+msgstr ""
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Plum 2"
+msgstr ""
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Plum 3"
+msgstr ""
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Plum 4"
+msgstr ""
+
+#: styles/ithaca.json
+msgctxt "Style variation name"
+msgid "Ithaca"
+msgstr ""
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Deep Blue"
+msgstr ""
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Deep Blue 75%"
+msgstr ""
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Deep Blue 5%"
+msgstr ""
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Cyan"
+msgstr ""
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Cornflower"
+msgstr ""
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Deep Blue"
+msgstr ""
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Deep Blue 75%"
+msgstr ""
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Deep Blue 5%"
+msgstr ""
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Cyan"
+msgstr ""
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Cornflower"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Style variation name"
+msgid "Ogygia"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Forest"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Forest 75%"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Forest Light"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Fern"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Navy"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Navy 2"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Navy 3"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Cerise"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Navy 4"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Forest"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Forest 75%"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Forest Light"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Fern"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Navy"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Navy 2"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Navy 3"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Cerise"
+msgstr ""
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Navy 4"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Style variation name"
+msgid "Open Sea"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Foam"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Night sea"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Deep water"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Line"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Foam 75%"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Sea glass"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Lagoon"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Sky"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Shell"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dusk"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Foam"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Night sea"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Deep water"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Line"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Foam 75%"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Sea glass"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Lagoon"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Sky"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Shell"
+msgstr ""
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Dusk"
+msgstr ""

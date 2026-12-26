@@ -15,12 +15,14 @@ Thank you for looking. Windrose Prow for Metis is part of [the Windrose Suite](h
 
 Please open an issue first, so we can agree on the approach. Then:
 
-- Target WordPress 7.2+ and PHP 7.4+ (what Metis requires).
-- Never modify WordPress core or third-party plugins: hooks, filters and public APIs only.
-- Follow the naming conventions (prefix `windrose`, `Windrose\<Name>` namespace, `windrose-<name>` text domain).
-- All user-facing strings translatable, US English, `sprintf` with numbered placeholders and `/* translators: */` comments.
-- No external request without the site owner's opt-in; no telemetry; no custom tables.
-- Check capabilities on the target site for every cross-site action; nonces; sanitize input, escape output.
+- Target WordPress 7.2+ and PHP 7.4+ (what Metis requires), and Metis's current `trunk`.
+- Never modify WordPress core or Metis, and do not copy Metis's files here: this theme has no templates, template parts, patterns, fonts or CSS of its own. What Metis should do differently is proposed to Metis.
+- `theme.json` and `styles/*.json` are written by `node bin/build-styles.mjs` from Metis's files and `src/styles.json`: change the source, build, commit both. Never edit the built files by hand (CI compares them with the build). Every style keeps Metis's fourteen color names, each with its twin.
+- Colors must be readable in both schemes: the build fails when an other scheme, or Open Sea's own colors, has text below 4.5 to 1 on its background (WCAG 2.2 AA), on the pairs Metis's templates and patterns use.
+- PHP only in `functions.php`, and only for what `theme.json` cannot do (today, the Dark Mode switch). No namespace: functions start with `windrose_prow_metis_` and constants with `WINDROSE_PROW_METIS_`; the one exception is `metis_mode_toggle_colors()`, Metis's own function, which this theme replaces. The file must run on PHP 7.4.
+- Escape what is printed, and check a value before it reaches a `style` element (as the twin colors are).
+- All user-facing strings translatable with the text domain `windrose-prow-metis`, US English. The names in the style files (a style's `title`, the names of its colors) are in US English too.
+- No request to another server: the fonts are Metis's, loaded from Metis's folder.
 
 ## Checks
 

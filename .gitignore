@@ -3,9 +3,11 @@
 /TODO.md
 /DONE.md
 
-# Build and test output.
+# The zip (bin/build-zip.sh).
 dist/
 *.zip
+
+# The browser tests: their packages, when installed in tests/e2e (README.md, Development), and their output.
 /tests/e2e/node_modules
 /tests/e2e/.results/
 

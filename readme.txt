@@ -3,7 +3,7 @@ Contributors: patricia70
 Requires at least: 7.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.2.0
+Stable tag: 0.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -23,7 +23,7 @@ Choosing a style copies its values into the site's saved styles: a later change 
 
 Requires the Metis theme.
 
-Warning: Metis is still in development. It has no release yet and changes almost every day: its color names, its Dark Mode switch or its styles can change at any time, and this theme may then show the wrong colors until it is adapted. This version was made for Metis as of 2026-12-23 (commit d4622b1 of https://github.com/WordPress/metis). Use it to try things out; for a live site, wait until Metis is released.
+Warning: Metis is still in development. Its files say version 1.0.0, but its repository has no tagged release, and it changes almost every day: its color names, its Dark Mode switch or its styles can change at any time, and this theme may then show the wrong colors until it is adapted. This version was made for Metis as of 2026-12-23 (commit d4622b1 of https://github.com/WordPress/metis). Use it to try things out; for a live site, wait until Metis is released.
 
 Windrose Prow for Metis is part of the Windrose Suite, a free set of plugins and themes for WordPress networks: https://www.webpresencecare.com/windrose/ . Each Windrose plugin and theme works on its own.
 
@@ -38,6 +38,10 @@ Security: please report vulnerabilities privately through GitHub: https://github
 Yes. I write the Windrose plugins and themes with Claude Code, Anthropic's AI coding assistant: I design each feature, test it on real sites and review every release, and every commit written with Claude says so. Independent reviews are welcome on GitHub.
 
 == Changelog ==
+
+= 0.2.1 =
+* No change in behavior: the styles and the Dark Mode switch are as they were, and sites need not choose their style again.
+* readme.txt: the credits name the three pictures of Metis that the screenshot shows (CC0), and the warning says where Metis stands (version 1.0.0 in its files, no tagged release).
 
 = 0.2.0 =
 * Rebuilt for the Metis of 2026-12-23, which renamed its colors: this theme no longer replaces Metis's palette. Every style holds Metis's fourteen color names (base, contrast, accent-1 to accent-10, base-2, base-3).
@@ -59,4 +63,10 @@ Windrose Prow for Metis is distributed under the terms of the GNU GPL v2 or late
 
 Windrose Prow for Metis is a child theme of Metis, (C) Automattic, GPLv2 or later. Its fonts are Metis's, loaded from Metis's folder. The styles Aeaea, Aeolia, Cimmeria, Ismarus, Ithaca and Ogygia are Metis's (colors, fonts, sizes), each with an other scheme added.
 
-Screenshot: made from the theme with the Open Sea style, GPLv2 or later.
+Screenshot: the theme with the Open Sea style, showing the top of Metis's front page with Metis's own demo content. GPLv2 or later, except its three pictures, which are Metis's:
+
+metis-artifact--heroes-templates.webp, metis-artifact--heroes-patterns.webp, metis-artifact--heroes-variations.webp
+Designs by Henrique Iamarino with images generated with AI on Midjourney
+License: CC0 1.0 Universal (CC0 1.0)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Source: https://iamarino.com

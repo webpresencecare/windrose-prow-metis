@@ -150,7 +150,7 @@ test.beforeAll( () => {
 	if ( wpNetwork( 'site', 'list', '--field=path' ).split( '\n' ).includes( `/${ SLUG }/` ) ) {
 		wpNetwork( 'site', 'delete', `--slug=${ SLUG }`, '--yes' );
 	}
-	siteId = wpNetwork( 'site', 'create', `--slug=${ SLUG }`, '--title=Prow Metis e2e', '--email=prow-metis-e2e@example.com', '--porcelain' );
+	siteId = wpNetwork( 'site', 'create', `--slug=${ SLUG }`, '--title=Prow Metis e2e', '--porcelain' );
 	wp( 'theme', 'enable', 'metis' );
 	wp( 'theme', 'enable', 'windrose-prow-metis' );
 	wp( 'theme', 'activate', 'windrose-prow-metis' );

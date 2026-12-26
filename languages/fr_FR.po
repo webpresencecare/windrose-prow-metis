@@ -1,0 +1,964 @@
+# French translation of Windrose Prow for Metis 0.2.2.
+# This file is distributed under the same license as the theme (GPL-2.0-or-later).
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-12-26 08:43:18+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: fr_FR\n"
+"Project-Id-Version: Windrose Prow for Metis 0.2.2\n"
+"X-Domain: windrose-prow-metis\n"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Dusk"
+msgstr "Sombre : Crépuscule"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Shell"
+msgstr "Sombre : Coquillage"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Sky"
+msgstr "Sombre : Ciel"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Lagoon"
+msgstr "Sombre : Lagon"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Sea glass"
+msgstr "Sombre : Verre de mer"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Foam 75%"
+msgstr "Sombre : Écume 75 %"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dusk"
+msgstr "Crépuscule"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Shell"
+msgstr "Coquillage"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Sky"
+msgstr "Ciel"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Lagoon"
+msgstr "Lagon"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Sea glass"
+msgstr "Verre de mer"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Foam 75%"
+msgstr "Écume 75 %"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Navy 4"
+msgstr "Clair : Marine 4"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Cerise"
+msgstr "Clair : Cerise"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Navy 3"
+msgstr "Clair : Marine 3"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Navy 2"
+msgstr "Clair : Marine 2"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Navy"
+msgstr "Clair : Marine"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Forest Light"
+msgstr "Clair : Forêt claire"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Forest 75%"
+msgstr "Clair : Forêt 75 %"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Navy 4"
+msgstr "Marine 4"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Cerise"
+msgstr "Cerise"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Navy 3"
+msgstr "Marine 3"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Navy 2"
+msgstr "Marine 2"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Navy"
+msgstr "Marine"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Forest Light"
+msgstr "Forêt claire"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Forest 75%"
+msgstr "Forêt 75 %"
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Cornflower"
+msgstr "Sombre : Bleuet"
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Cornflower"
+msgstr "Bleuet"
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Plum 4"
+msgstr "Clair : Prune 4"
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Plum 3"
+msgstr "Clair : Prune 3"
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Plum 2"
+msgstr "Clair : Prune 2"
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Plum"
+msgstr "Clair : Prune"
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Mulberry Light"
+msgstr "Clair : Mûre claire"
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Mulberry 75%"
+msgstr "Clair : Mûre 75 %"
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Plum 4"
+msgstr "Prune 4"
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Plum 3"
+msgstr "Prune 3"
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Plum 2"
+msgstr "Prune 2"
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Plum"
+msgstr "Prune"
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Mulberry Light"
+msgstr "Mûre claire"
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Mulberry 75%"
+msgstr "Mûre 75 %"
+
+#: styles/cimmeria.json styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Ink"
+msgstr "Clair : Encre"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: Steel"
+msgstr "Clair : Acier"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: Lead"
+msgstr "Clair : Plomb"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: Soot"
+msgstr "Clair : Suie"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: Iron"
+msgstr "Clair : Fer"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: Carbon"
+msgstr "Clair : Carbone"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: Black 75%"
+msgstr "Clair : Noir 75 %"
+
+#: styles/cimmeria.json styles/ismarus.json styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Strong Contrast"
+msgstr "Clair : Contraste fort"
+
+#: styles/cimmeria.json styles/ismarus.json
+msgctxt "Color name"
+msgid "Ink"
+msgstr "Encre"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Steel"
+msgstr "Acier"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Lead"
+msgstr "Plomb"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Soot"
+msgstr "Suie"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Iron"
+msgstr "Fer"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Carbon"
+msgstr "Carbone"
+
+#: styles/aeolia.json styles/ithaca.json styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Sand"
+msgstr "Sombre : Sable"
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Lime"
+msgstr "Sombre : Citron vert"
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Citron"
+msgstr "Sombre : Citron"
+
+#: styles/aeolia.json styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Mint"
+msgstr "Sombre : Menthe"
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Mist Light"
+msgstr "Sombre : Brume claire"
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Mist 75%"
+msgstr "Sombre : Brume 75 %"
+
+#: styles/aeolia.json styles/ithaca.json styles/open-sea.json
+msgctxt "Color name"
+msgid "Sand"
+msgstr "Sable"
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Lime"
+msgstr "Citron vert"
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Citron"
+msgstr "Citron"
+
+#: styles/aeolia.json styles/ithaca.json
+msgctxt "Color name"
+msgid "Mint"
+msgstr "Menthe"
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Mist Light"
+msgstr "Brume claire"
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Mist 75%"
+msgstr "Brume 75 %"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Aqua"
+msgstr "Sombre : Aqua"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Slate"
+msgstr "Sombre : Ardoise"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Lavender"
+msgstr "Sombre : Lavande"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Cream Light"
+msgstr "Sombre : Crème clair"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Cream 75%"
+msgstr "Sombre : Crème 75 %"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Aqua"
+msgstr "Aqua"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Slate"
+msgstr "Ardoise"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Lavender"
+msgstr "Lavande"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Cream Light"
+msgstr "Crème clair"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Cream 75%"
+msgstr "Crème 75 %"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark: Pink"
+msgstr "Sombre : Rose"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark: Periwinkle"
+msgstr "Sombre : Pervenche"
+
+#: theme.json styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Blue"
+msgstr "Sombre : Bleu"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark: Green"
+msgstr "Sombre : Vert"
+
+#: theme.json styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Coral"
+msgstr "Sombre : Corail"
+
+#: theme.json styles/ithaca.json styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: White"
+msgstr "Sombre : Blanc"
+
+#: theme.json styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Snow 75%"
+msgstr "Sombre : Neige 75 %"
+
+#: theme.json styles/aeaea.json styles/aeolia.json styles/ithaca.json
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Strong Contrast"
+msgstr "Sombre : Contraste fort"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Pink"
+msgstr "Rose"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Periwinkle"
+msgstr "Pervenche"
+
+#: theme.json styles/aeolia.json
+msgctxt "Color name"
+msgid "Blue"
+msgstr "Bleu"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Green"
+msgstr "Vert"
+
+#: theme.json styles/ithaca.json
+msgctxt "Color name"
+msgid "Coral"
+msgstr "Corail"
+
+#: theme.json styles/ithaca.json
+msgctxt "Color name"
+msgid "Snow 75%"
+msgstr "Neige 75 %"
+
+#: theme.json styles/aeaea.json styles/aeolia.json styles/cimmeria.json
+#: styles/ismarus.json styles/ithaca.json styles/ogygia.json
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Strong Contrast"
+msgstr "Contraste fort"
+
+#: functions.php:136
+msgid "Light mode"
+msgstr "Mode clair"
+
+#. Description of the theme
+#: style.css:6
+msgid "A child of Metis for the Windrose Suite. Metis's Dark Mode switch shows the other scheme of the site's own style (dark for a light style, light for a dark one), for Metis's default style, its six variations and Open Sea."
+msgstr "Un thème enfant de Metis pour la Windrose Suite. L’interrupteur Mode sombre de Metis affiche l’autre version du style propre au site (sombre pour un style clair, claire pour un style sombre), pour le style par défaut de Metis, ses six variations et Haute mer."
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Line"
+msgstr "Sombre : Ligne"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Night sea"
+msgstr "Sombre : Mer de nuit"
+
+#: styles/aeaea.json styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Teal"
+msgstr "Sombre : Sarcelle"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Deep water"
+msgstr "Sombre : Eau profonde"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Foam"
+msgstr "Sombre : Écume"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Line"
+msgstr "Ligne"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Night sea"
+msgstr "Mer de nuit"
+
+#: styles/aeaea.json styles/ithaca.json
+msgctxt "Color name"
+msgid "Teal"
+msgstr "Sarcelle"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Deep water"
+msgstr "Eau profonde"
+
+#: styles/open-sea.json
+msgctxt "Color name"
+msgid "Foam"
+msgstr "Écume"
+
+#: styles/open-sea.json
+msgctxt "Style variation name"
+msgid "Open Sea"
+msgstr "Haute mer"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Fern"
+msgstr "Clair : Fougère"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Forest"
+msgstr "Clair : Forêt"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Fern"
+msgstr "Fougère"
+
+#: styles/ogygia.json
+msgctxt "Color name"
+msgid "Forest"
+msgstr "Forêt"
+
+#: styles/ogygia.json
+msgctxt "Style variation name"
+msgid "Ogygia"
+msgstr "Ogygie"
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Deep Blue 5%"
+msgstr "Sombre : Bleu profond 5 %"
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Deep Blue"
+msgstr "Sombre : Bleu profond"
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Cyan"
+msgstr "Sombre : Cyan"
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Deep Blue 75%"
+msgstr "Sombre : Bleu profond 75 %"
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Deep Blue 5%"
+msgstr "Bleu profond 5 %"
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Deep Blue"
+msgstr "Bleu profond"
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Cyan"
+msgstr "Cyan"
+
+#: styles/ithaca.json
+msgctxt "Color name"
+msgid "Deep Blue 75%"
+msgstr "Bleu profond 75 %"
+
+#: styles/ithaca.json
+msgctxt "Style variation name"
+msgid "Ithaca"
+msgstr "Ithaque"
+
+#: styles/ismarus.json styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Off White 5%"
+msgstr "Clair : Blanc cassé 5 %"
+
+#: styles/ismarus.json styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Off White"
+msgstr "Clair : Blanc cassé"
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Rose"
+msgstr "Clair : Rose"
+
+#: styles/ismarus.json styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Off White 75%"
+msgstr "Clair : Blanc cassé 75 %"
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Light: Mulberry"
+msgstr "Clair : Mûre"
+
+#: styles/ismarus.json styles/ogygia.json
+msgctxt "Color name"
+msgid "Off White 5%"
+msgstr "Blanc cassé 5 %"
+
+#: styles/ismarus.json styles/ogygia.json
+msgctxt "Color name"
+msgid "Off White"
+msgstr "Blanc cassé"
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Rose"
+msgstr "Rose"
+
+#: styles/ismarus.json styles/ogygia.json
+msgctxt "Color name"
+msgid "Off White 75%"
+msgstr "Blanc cassé 75 %"
+
+#: styles/ismarus.json
+msgctxt "Color name"
+msgid "Mulberry"
+msgstr "Mûre"
+
+#: styles/ismarus.json
+msgctxt "Style variation name"
+msgid "Ismarus"
+msgstr "Ismaros"
+
+#: styles/cimmeria.json styles/ismarus.json styles/ogygia.json
+msgctxt "Duotone name"
+msgid "Artwork"
+msgstr "Œuvre d’art"
+
+#: styles/cimmeria.json styles/ismarus.json styles/ogygia.json
+msgctxt "Duotone name"
+msgid "Black and white"
+msgstr "Noir et blanc"
+
+#: styles/cimmeria.json styles/ismarus.json styles/ogygia.json
+msgctxt "Color name"
+msgid "Light: Border"
+msgstr "Clair : Bordure"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: White 5%"
+msgstr "Clair : Blanc 5 %"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: White"
+msgstr "Clair : Blanc"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: Graphite"
+msgstr "Clair : Graphite"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: White 70%"
+msgstr "Clair : Blanc 70 %"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Light: Black"
+msgstr "Clair : Noir"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "White 5%"
+msgstr "Blanc 5 %"
+
+#: theme.json styles/cimmeria.json styles/ithaca.json styles/open-sea.json
+msgctxt "Color name"
+msgid "White"
+msgstr "Blanc"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "Graphite"
+msgstr "Graphite"
+
+#: styles/cimmeria.json
+msgctxt "Color name"
+msgid "White 70%"
+msgstr "Blanc 70 %"
+
+#: styles/cimmeria.json
+msgctxt "Style variation name"
+msgid "Cimmeria"
+msgstr "Cimmérie"
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Wine 5%"
+msgstr "Sombre : Lie-de-vin 5 %"
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Wine"
+msgstr "Sombre : Lie-de-vin"
+
+#: styles/aeaea.json styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Orchid"
+msgstr "Sombre : Orchidée"
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Dark: Wine 75%"
+msgstr "Sombre : Lie-de-vin 75 %"
+
+#: styles/aeolia.json styles/open-sea.json
+msgctxt "Color name"
+msgid "Dark: Mist"
+msgstr "Sombre : Brume"
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Wine 5%"
+msgstr "Lie-de-vin 5 %"
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Wine"
+msgstr "Lie-de-vin"
+
+#: styles/aeaea.json styles/aeolia.json
+msgctxt "Color name"
+msgid "Orchid"
+msgstr "Orchidée"
+
+#: styles/aeolia.json
+msgctxt "Color name"
+msgid "Wine 75%"
+msgstr "Lie-de-vin 75 %"
+
+#: styles/aeolia.json styles/open-sea.json
+msgctxt "Color name"
+msgid "Mist"
+msgstr "Brume"
+
+#: styles/aeolia.json
+msgctxt "Style variation name"
+msgid "Aeolia"
+msgstr "Éolie"
+
+#: styles/aeaea.json styles/aeolia.json styles/ismarus.json styles/ithaca.json
+#: styles/ogygia.json
+msgctxt "Font size name"
+msgid "4X-Large"
+msgstr "Grande 4X"
+
+#: styles/aeaea.json styles/aeolia.json styles/ismarus.json styles/ithaca.json
+#: styles/ogygia.json
+msgctxt "Font size name"
+msgid "3X-Large"
+msgstr "Grande 3X"
+
+#: styles/aeaea.json styles/aeolia.json styles/ismarus.json styles/ithaca.json
+#: styles/ogygia.json
+msgctxt "Font size name"
+msgid "2X-Large"
+msgstr "Très très grande"
+
+#: styles/aeaea.json styles/aeolia.json styles/ismarus.json styles/ithaca.json
+#: styles/ogygia.json
+msgctxt "Font size name"
+msgid "X-Large"
+msgstr "Très grande"
+
+#: styles/aeaea.json styles/aeolia.json styles/ismarus.json styles/ithaca.json
+#: styles/ogygia.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "Grande"
+
+#: styles/aeaea.json styles/aeolia.json styles/ismarus.json styles/ithaca.json
+#: styles/ogygia.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr "Moyenne"
+
+#: styles/aeaea.json styles/aeolia.json styles/ismarus.json styles/ithaca.json
+#: styles/ogygia.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "Petite"
+
+#: styles/aeaea.json styles/aeolia.json styles/ismarus.json styles/ithaca.json
+#: styles/ogygia.json
+msgctxt "Font size name"
+msgid "X-Small"
+msgstr "Très petite"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Espresso 5%"
+msgstr "Sombre : Expresso 5 %"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Espresso"
+msgstr "Sombre : Expresso"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Honey"
+msgstr "Sombre : Miel"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Espresso 75%"
+msgstr "Sombre : Expresso 75 %"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Dark: Cream"
+msgstr "Sombre : Crème"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Espresso 5%"
+msgstr "Expresso 5 %"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Espresso"
+msgstr "Expresso"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Honey"
+msgstr "Miel"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Espresso 75%"
+msgstr "Expresso 75 %"
+
+#: styles/aeaea.json
+msgctxt "Color name"
+msgid "Cream"
+msgstr "Crème"
+
+#: styles/aeaea.json
+msgctxt "Style variation name"
+msgid "Aeaea"
+msgstr "Ééa"
+
+#: theme.json styles/aeaea.json styles/aeolia.json styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Border"
+msgstr "Sombre : Bordure"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark: Black 5%"
+msgstr "Sombre : Noir 5 %"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark: Black"
+msgstr "Sombre : Noir"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark: Gold"
+msgstr "Sombre : Or"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Dark: Black 75%"
+msgstr "Sombre : Noir 75 %"
+
+#: theme.json styles/ithaca.json
+msgctxt "Color name"
+msgid "Dark: Snow"
+msgstr "Sombre : Neige"
+
+#: theme.json styles/aeaea.json styles/aeolia.json styles/cimmeria.json
+#: styles/ismarus.json styles/ithaca.json styles/ogygia.json
+msgctxt "Color name"
+msgid "Border"
+msgstr "Bordure"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Black 5%"
+msgstr "Noir 5 %"
+
+#: theme.json styles/cimmeria.json
+msgctxt "Color name"
+msgid "Black"
+msgstr "Noir"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Gold"
+msgstr "Or"
+
+#: theme.json styles/cimmeria.json
+msgctxt "Color name"
+msgid "Black 75%"
+msgstr "Noir 75 %"
+
+#: theme.json styles/ithaca.json
+msgctxt "Color name"
+msgid "Snow"
+msgstr "Neige"
+
+#. Author URI of the theme
+#: style.css:5
+msgid "https://patriciabt.com"
+msgstr "https://patriciabt.com"
+
+#. Author of the theme
+#: style.css:4
+msgid "Patricia BT"
+msgstr "Patricia BT"
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://www.webpresencecare.com/themes"
+msgstr "https://www.webpresencecare.com/themes"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Windrose Prow for Metis"
+msgstr "Windrose Prow for Metis"
